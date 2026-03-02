@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mondrian Project</title>
+  <style>
+    /* 
+    Write your CSS here 
+    Gap Colour: #000
+    White: #F0F1EC
+    Red: #E72F24
+    Black: #232629
+    Blue: #004592
+    Yellow: #F9D01E
+
+    For dimensions, see dimensions.png image.
+    HINT: Remember you can't change the properties of grid lines.
+    But grid lines are transparent!
+    */
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      padding: 0;
+    }
+   .container {
+    height: 748px;
+    width: 748px;
+    display: grid;
+    background-color: #000;
+    gap: 9px;
+
+    grid-template-rows: 414px 130px 155px 20px;
+    grid-template-columns: 320px 198px 153px 50px;
+}
+    .item-1{
+      grid-area:1/1/1/2;
+      background-color:#E72F24;
+    }
+    .item-2{
+      grid-area:2/2/1/span 3;
+      background-color:#F0F1EC;
+    }
+    .item-3{
+      grid-area:2/1/4/1;
+      background-color:#F0F1EC;
+    }
+    .item-4{
+      grid-area:2/2/4/4;
+      background-color:#F0F1EC;
+    }
+    .item-5{
+      background-color:#004592;
+      grid-row-start:2;
+      grid-row-end:130px;
+    }
+    .item-6{
+      grid-row-start:4;
+      grid-row-end:4;
+      grid-column-start:2;
+      grid-column-end:198px;
+      background-color:#F9D01E;
+    }
+    .item-7{
+      grid-row-start:4;
+      grid-row-end:4;
+      grid-column-start:3;
+      grid-column-end:153px;
+      background-color:#232629;
+    }
+    .item-8{
+      grid-row-start:span 2;
+      background-color:#F0F1EC;
+    }
+    .item-9{
+      background-color:#F0F1EC;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Write your HTML here -->
+   <div class="container">
+    <div class="item-1"></div>
+    <div class="item-2"></div>
+    <div class="item-3"></div>
+    <div class="item-4"></div>
+    <div class="item-5"></div>
+    <div class="item-6"></div>
+    <div class="item-7"></div>
+    <div class="item-8"></div>
+    <div class="item-9"></div>
+   </div>
+</body>
+
+</html>
